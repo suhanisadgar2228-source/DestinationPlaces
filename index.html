@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DestinationPlaces is your travel partner for memorable holidays, curated tour packages and beautiful journeys.">
+  <title>DestinationPlaces | Travel Beyond Ordinary</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home"><span class="brand-icon">D</span><span>Destination<span class="brand-accent">Places</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#packages">Tour packages</a><a href="#experiences">Why travel with us</a><a href="#about">About</a>
+      <a class="nav-book" href="#booking">Plan your trip <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">YOUR JOURNEY. OUR PASSION.</p>
+        <h1>Travel more.<br><em>Worry less.</em></h1>
+        <p class="hero-text">Discover beautiful destinations, thoughtfully planned holidays and moments you'll remember for a lifetime.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#packages">Explore tour packages <span>→</span></a><a class="play-link" href="#about">Discover our story <span>↗</span></a></div>
+      </div>
+      <div class="hero-bottom"><span>✦ MADE FOR THE LOVE OF TRAVEL</span><span>INDIA & BEYOND</span></div>
+    </section>
+
+    <section class="quick-search" aria-label="Find a holiday">
+      <div class="search-intro"><span class="eyebrow">START EXPLORING</span><strong>Where would you like to go?</strong></div>
+      <label><span>Destination</span><select id="destinationSelect"><option value="">Choose a destination</option><option>Goa</option><option>Manali</option><option>Jaipur</option><option>Kerala</option><option>Leh–Ladakh</option><option>Andaman Islands</option></select></label>
+      <label><span>Travel style</span><select id="styleSelect"><option value="">Any experience</option><option>Beach</option><option>Adventure</option><option>Culture</option><option>Nature</option></select></label>
+      <a class="btn btn-dark" href="#packages" id="searchPackages">Find trips <span>→</span></a>
+    </section>
+
+    <section class="section intro" id="about">
+      <div class="intro-image"><img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1100&q=85" alt="A peaceful lake surrounded by mountains"><div class="image-note"><strong>Every trip</strong><span>has a story worth telling.</span></div></div>
+      <div class="intro-copy"><p class="eyebrow">WELCOME TO DESTINATIONPLACES</p><h2>We don't just plan trips.<br>We create <em>memories.</em></h2><p>From your first travel idea to the journey back home, we're here to make every step simple, comfortable and exciting. Choose your destination and let us help you plan a holiday that feels like yours.</p><a class="under-link" href="#booking">Let's plan your journey <span>→</span></a></div>
+    </section>
+
+    <section class="packages section" id="packages">
+      <div class="section-title"><div><p class="eyebrow">HANDPICKED HOLIDAYS</p><h2>Popular tour <em>packages</em></h2></div><p>Little escapes. Big memories.</p></div>
+      <div class="package-grid" id="packageGrid">
+        <article class="package-card" data-destination="Goa" data-style="Beach"><div class="package-photo"><img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1000&q=85" alt="Goa tropical beach"><span class="tag">BEACH ESCAPE</span></div><div class="package-info"><div class="package-meta"><span>📍 Goa, India</span><span>4 days / 3 nights</span></div><h3>Goa Getaway</h3><p>Golden beaches, colourful markets, coastal cafés and unforgettable sunsets.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹9,999 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Goa Getaway" aria-label="Enquire about Goa Getaway">↗</a></div></div></article>
+        <article class="package-card" data-destination="Manali" data-style="Adventure"><div class="package-photo"><img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?auto=format&fit=crop&w=1000&q=85" alt="Himalayan mountains near Manali"><span class="tag">MOUNTAIN ADVENTURE</span></div><div class="package-info"><div class="package-meta"><span>📍 Manali, India</span><span>5 days / 4 nights</span></div><h3>Manali Mountain Retreat</h3><p>Explore pine forests, mountain views, riverside cafés and snowy adventures.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹14,999 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Manali Mountain Retreat" aria-label="Enquire about Manali package">↗</a></div></div></article>
+        <article class="package-card" data-destination="Jaipur" data-style="Culture"><div class="package-photo"><img src="https://images.unsplash.com/photo-1599661046827-dacff0c0f09a?auto=format&fit=crop&w=1000&q=85" alt="Hawa Mahal in Jaipur"><span class="tag">ROYAL CULTURE</span></div><div class="package-info"><div class="package-meta"><span>📍 Jaipur, India</span><span>3 days / 2 nights</span></div><h3>Royal Jaipur Tour</h3><p>Discover grand forts, pink streets, traditional crafts and royal flavours.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹8,499 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Royal Jaipur Tour" aria-label="Enquire about Jaipur package">↗</a></div></div></article>
+        <article class="package-card" data-destination="Kerala" data-style="Nature"><div class="package-photo"><img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1000&q=85" alt="Kerala green backwaters"><span class="tag">NATURE & WELLNESS</span></div><div class="package-info"><div class="package-meta"><span>📍 Kerala, India</span><span>5 days / 4 nights</span></div><h3>Kerala Backwater Bliss</h3><p>Slow down among lush hills, peaceful backwaters and tropical landscapes.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹16,499 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Kerala Backwater Bliss" aria-label="Enquire about Kerala package">↗</a></div></div></article>
+        <article class="package-card" data-destination="Leh–Ladakh" data-style="Adventure"><div class="package-photo"><img src="https://images.unsplash.com/photo-1566837497312-7be4a7a4b9a5?auto=format&fit=crop&w=1000&q=85" alt="Ladakh mountain landscape"><span class="tag">ROAD TRIP</span></div><div class="package-info"><div class="package-meta"><span>📍 Leh–Ladakh, India</span><span>6 days / 5 nights</span></div><h3>Ladakh Explorer</h3><p>Ride through dramatic mountain roads and discover lakes and monasteries.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹24,999 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Ladakh Explorer" aria-label="Enquire about Ladakh package">↗</a></div></div></article>
+        <article class="package-card" data-destination="Andaman Islands" data-style="Beach"><div class="package-photo"><img src="https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?auto=format&fit=crop&w=1000&q=85" alt="Turquoise sea and tropical beach"><span class="tag">ISLAND HOLIDAY</span></div><div class="package-info"><div class="package-meta"><span>📍 Andaman, India</span><span>5 days / 4 nights</span></div><h3>Andaman Island Escape</h3><p>Swim in clear waters, relax on soft sands and explore colourful marine life.</p><div class="package-bottom"><div><small>PACKAGE FROM</small><strong>₹22,999 <small>/ person</small></strong></div><a href="#booking" class="arrow-link" data-book="Andaman Island Escape" aria-label="Enquire about Andaman package">↗</a></div></div></article>
+      </div>
+      <p class="empty-state" id="emptyState" hidden>No packages match your selection. Try another destination or travel style.</p>
+      <p class="disclaimer">*Prices are sample starting prices for this demo website. Actual prices, availability and inclusions should be confirmed before booking.</p>
+    </section>
+
+    <section class="why section" id="experiences"><div class="section-title"><div><p class="eyebrow light">THE DESTINATIONPLACES DIFFERENCE</p><h2>Travel made <em>easy.</em></h2></div><p>Good journeys begin with good planning.</p></div><div class="benefits"><article><span class="benefit-icon">✦</span><h3>Trips made for you</h3><p>Choose experiences and destinations that match your travel style.</p></article><article><span class="benefit-icon">♡</span><h3>Care at every step</h3><p>Get helpful guidance while planning your holiday and itinerary.</p></article><article><span class="benefit-icon">⌖</span><h3>Memorable experiences</h3><p>Discover local highlights, hidden gems and meaningful moments.</p></article><article><span class="benefit-icon">✓</span><h3>Simple planning</h3><p>Share your travel idea and let us help you take the next step.</p></article></div></section>
+
+    <section class="booking section" id="booking"><div class="booking-copy"><p class="eyebrow">YOUR NEXT ADVENTURE AWAITS</p><h2>Let's plan something <em>beautiful.</em></h2><p>Tell us a little about your dream holiday. Send an enquiry and our travel team can follow up with you.</p><div class="contact-line"><span>✉</span><div><small>EMAIL US</small><strong>suhanisadgar2228@gmail.com</strong></div></div><div class="contact-line"><span>⌖</span><div><small>TRAVEL WITH US</small><strong>Explore India, one journey at a time</strong></div></div></div>
+      <form class="booking-form" id="bookingForm">
+        <h3>Plan your trip</h3><p class="form-subtitle">Fill in your details to prepare an enquiry.</p>
+        <div class="form-row"><label>Your name<input name="name" type="text" placeholder="Enter your name" required></label><label>Email address<input name="email" type="email" placeholder="you@example.com" required></label></div>
+        <div class="form-row"><label>Destination<select name="destination" id="formDestination" required><option value="">Select destination</option><option>Goa</option><option>Manali</option><option>Jaipur</option><option>Kerala</option><option>Leh–Ladakh</option><option>Andaman Islands</option><option>Other</option></select></label><label>Travellers<input name="travellers" type="number" min="1" max="30" value="2" required></label></div>
+        <label>Preferred travel date<input name="date" type="date" id="travelDate"></label>
+        <label>Tell us about your trip<textarea name="message" rows="3" placeholder="Your budget, interests or any special requests..."></textarea></label>
+        <button class="btn btn-primary submit-btn" type="submit">Prepare my enquiry <span>→</span></button>
+        <p class="form-note">Demo form: it will prepare an email draft; no booking or payment is made.</p>
+        <p class="form-status" id="formStatus" role="status"></p>
+      </form>
+    </section>
+
+    <section class="closing-quote"><p class="eyebrow light">A THOUGHT TO TAKE WITH YOU</p><h2>Life is short and the world is wide.<br><em>Go make a memory.</em></h2><a class="btn btn-light" href="#packages">Find your happy place <span>→</span></a></section>
+  </main>
+
+  <footer class="footer"><a class="brand footer-brand" href="#home"><span class="brand-icon">D</span><span>Destination<span class="brand-accent">Places</span></span></a><p>Your travel partner for journeys that matter.</p><div class="footer-links"><a href="#home">Home</a><a href="#packages">Packages</a><a href="#booking">Contact</a></div><small>© <span id="year"></span> DestinationPlaces. Demo travel company website.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
